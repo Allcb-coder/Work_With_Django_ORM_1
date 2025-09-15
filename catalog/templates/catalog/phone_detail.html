@@ -1,0 +1,6 @@
+<h1>{{ phone.name }}</h1>
+<p>Стоимость: {{ phone.price }} ₽</p>
+<p>Дата выхода: {{ phone.release_date }}</p>
+<p>LTE: {{ phone.lte_exists|yesno:"да,нет" }}</p>
+<img src="{{ phone.image }}" width="300">
+<a href="/catalog/">← Назад</a>
